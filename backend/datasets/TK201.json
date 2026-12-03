@@ -1,0 +1,218 @@
+{
+  "kitId": "TK201",
+  "robotName": "Tiko",
+  "emoji": "🐢",
+  "tagline": "Slow and steady wins the race — with Tiko!",
+  "description": "Tiko is a turtle-shaped robot built for curious learners aged 8-12. Tiko moves methodically, teaches patience and logical thinking, and introduces kids to sensor-based programming.",
+  "color": "#4CAF50",
+  "ageRange": "8-12 years",
+  "difficulty": "Beginner to Intermediate",
+  "features": [
+    "4-wheel drive chassis",
+    "Color sensor for color detection",
+    "Ultrasonic distance sensor",
+    "Temperature sensor",
+    "RGB LED shell lighting",
+    "Bluetooth and USB programming",
+    "Block and Python coding support",
+    "Expandable sensor ports"
+  ],
+  "components": [
+    { "name": "Main Control Board", "qty": 1, "description": "Tiko's programmable brain" },
+    { "name": "DC Motors", "qty": 4, "description": "4-wheel drive system" },
+    { "name": "Ultrasonic Sensor", "qty": 1, "description": "Measures distance to objects" },
+    { "name": "Color Sensor", "qty": 1, "description": "Detects colors on surfaces" },
+    { "name": "Temperature Sensor", "qty": 1, "description": "Reads ambient temperature" },
+    { "name": "RGB LED Strip", "qty": 1, "description": "Tiko's glowing shell" },
+    { "name": "Bluetooth Module", "qty": 1, "description": "Wireless communication" },
+    { "name": "USB Cable", "qty": 1, "description": "For wired programming" },
+    { "name": "Battery Pack", "qty": 1, "description": "Rechargeable Li-ion battery" },
+    { "name": "Turtle Shell Chassis", "qty": 1, "description": "Tiko's protective shell body" }
+  ],
+  "setupInstructions": [
+    "Unbox all components and identify each part using the component guide.",
+    "Attach the 4 motors to the chassis corners.",
+    "Connect wheels to each motor.",
+    "Mount the control board in the center of the chassis.",
+    "Connect motors: Front-Left to M1, Front-Right to M2, Rear-Left to M3, Rear-Right to M4.",
+    "Attach the ultrasonic sensor to the front of the shell.",
+    "Connect the color sensor to the bottom-front port.",
+    "Plug the temperature sensor into the T1 port.",
+    "Attach the RGB LED strip around the shell edge.",
+    "Insert the rechargeable battery and connect to the power port.",
+    "Attach the turtle shell top piece.",
+    "Charge the battery fully before first use (2-3 hours).",
+    "Install Funobotz app and connect via Bluetooth or USB."
+  ],
+  "safetyInstructions": [
+    "Charge only with the provided USB charger.",
+    "Do not overcharge — disconnect when fully charged.",
+    "Keep Tiko away from water and moisture.",
+    "Do not place heavy objects on Tiko's shell.",
+    "Supervise young children during assembly.",
+    "Do not attempt to open the control board casing."
+  ],
+  "learningStages": {
+    "beginner": {
+      "label": "Stage 1: Hello Tiko",
+      "topics": [
+        "Introduction to Tiko",
+        "Basic movement controls",
+        "Understanding sensors",
+        "Using the Funobotz app",
+        "Color detection basics"
+      ],
+      "activities": [
+        "Drive Tiko through a simple path",
+        "Make Tiko detect different colors",
+        "Read the temperature with Tiko"
+      ]
+    },
+    "intermediate": {
+      "label": "Stage 2: Smart Tiko",
+      "topics": [
+        "Block-based programming",
+        "Conditional logic (if/else)",
+        "Sensor-triggered actions",
+        "Color-based navigation",
+        "Distance measurement"
+      ],
+      "activities": [
+        "Program Tiko to stop at red and go at green",
+        "Create a color-sorting challenge",
+        "Build a distance alarm with Tiko"
+      ]
+    },
+    "advanced": {
+      "label": "Stage 3: Code Tiko",
+      "topics": [
+        "Introduction to Python with Tiko",
+        "Reading multiple sensors simultaneously",
+        "Data logging",
+        "Creating autonomous behaviors",
+        "Sharing and publishing Tiko programs"
+      ],
+      "activities": [
+        "Write a Python script for Tiko's patrol mode",
+        "Build a temperature monitoring station",
+        "Create a Tiko color-maze challenge"
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "id": "faq_001",
+      "keywords": ["turn on", "power", "start", "not turning on", "won't start"],
+      "question": "How do I turn Tiko on?",
+      "answer": "Press and hold the power button on Tiko's side for 2 seconds. The RGB shell will light up green to show Tiko is ready! If nothing happens, the battery may need charging."
+    },
+    {
+      "id": "faq_002",
+      "keywords": ["charge", "battery", "charging", "low battery", "power"],
+      "question": "How do I charge Tiko's battery?",
+      "answer": "Connect the provided USB-C cable to Tiko's charging port (under the shell). The charging light turns red while charging and green when fully charged. A full charge takes about 2-3 hours."
+    },
+    {
+      "id": "faq_003",
+      "keywords": ["color sensor", "color", "not detecting", "wrong color", "color detection"],
+      "question": "Tiko's color sensor is not working correctly.",
+      "answer": "Place Tiko on a flat, well-lit surface. The color sensor works best in normal indoor lighting. Make sure the sensor is clean and facing down. Calibrate the sensor in the app by going to Settings > Calibrate Color Sensor."
+    },
+    {
+      "id": "faq_004",
+      "keywords": ["python", "code", "programming", "how to program", "coding"],
+      "question": "How do I program Tiko with Python?",
+      "answer": "Connect Tiko to your computer with the USB cable. Open the Funobotz Code Editor. Select 'Python Mode'. You'll see starter code already loaded! Try changing the numbers in the move() function to make Tiko go different distances."
+    },
+    {
+      "id": "faq_005",
+      "keywords": ["temperature", "temp sensor", "reading", "temperature wrong"],
+      "question": "How does Tiko's temperature sensor work?",
+      "answer": "Tiko's temperature sensor reads the air temperature around it. In the app, go to 'Sensors' and tap 'Temperature' to see the reading. You can also program Tiko to say the temperature out loud using the sound blocks!"
+    },
+    {
+      "id": "faq_006",
+      "keywords": ["bluetooth", "connect", "pair", "not connecting", "app"],
+      "question": "Tiko won't connect to the app.",
+      "answer": "Make sure Tiko is turned on and Bluetooth is enabled on your device. In the app, tap the Bluetooth icon and select 'Tiko-TK201'. If it doesn't appear, turn Tiko off and on again, then try connecting within 30 seconds."
+    },
+    {
+      "id": "faq_007",
+      "keywords": ["move", "not moving", "stuck", "motor", "wheel"],
+      "question": "Tiko is not moving properly.",
+      "answer": "Check that all 4 motor wires are connected (M1-M4). Make sure the battery is charged. If Tiko moves in circles, check that all wheels are the same size and properly attached. Try recalibrating the motors in the app."
+    },
+    {
+      "id": "faq_008",
+      "keywords": ["led", "lights", "rgb", "shell light", "not lighting"],
+      "question": "Tiko's shell lights are not working.",
+      "answer": "Check that the RGB LED strip connector is plugged into the LED port on the board. In the app, go to 'Lights' and try selecting a color. If some LEDs work but others don't, the strip may have a loose connection."
+    }
+  ],
+  "troubleshooting": [
+    {
+      "id": "ts_001",
+      "category": "power",
+      "keywords": ["not turning on", "won't start", "dead", "no power"],
+      "problem": "Tiko won't turn on",
+      "cause": "Discharged battery or power button issue",
+      "steps": [
+        "Connect Tiko to the charger and wait 30 minutes",
+        "Try pressing the power button for 3 seconds",
+        "Check that the battery connector is firmly attached",
+        "Look for the charging indicator light",
+        "If still not working, try a different USB cable"
+      ],
+      "safetyNote": "Only use the provided charger. Third-party chargers may damage the battery.",
+      "severity": "low"
+    },
+    {
+      "id": "ts_002",
+      "category": "motor",
+      "keywords": ["motor", "not moving", "one wheel", "spinning", "direction wrong"],
+      "problem": "Tiko moves in wrong direction or one wheel doesn't work",
+      "cause": "Motor wire in wrong port or motor fault",
+      "steps": [
+        "Turn Tiko OFF",
+        "Check motor connections: FL=M1, FR=M2, RL=M3, RR=M4",
+        "Make sure all connectors are fully inserted",
+        "Turn ON and test each motor individually in the app",
+        "If a motor doesn't respond, try swapping it with another port to test"
+      ],
+      "safetyNote": "Always power off before adjusting wires.",
+      "severity": "medium"
+    },
+    {
+      "id": "ts_003",
+      "category": "sensor",
+      "keywords": ["color sensor", "wrong reading", "not detecting", "calibration"],
+      "problem": "Color sensor giving wrong readings",
+      "cause": "Needs calibration or dirty sensor lens",
+      "steps": [
+        "Clean the sensor lens with a dry soft cloth",
+        "Place Tiko on a white surface and run calibration in app",
+        "Test in consistent lighting — avoid shadows",
+        "Make sure sensor is 5-15mm from the surface",
+        "Recalibrate using Settings > Sensors > Color Calibration"
+      ],
+      "safetyNote": "Do not scratch the sensor lens.",
+      "severity": "low"
+    },
+    {
+      "id": "ts_004",
+      "category": "connectivity",
+      "keywords": ["usb", "not recognized", "computer", "driver", "programming"],
+      "problem": "Computer doesn't recognize Tiko via USB",
+      "cause": "Missing driver or faulty cable",
+      "steps": [
+        "Try a different USB cable",
+        "Install the Funobotz USB driver from funobotz.ai/drivers",
+        "Try a different USB port on your computer",
+        "Restart your computer after driver installation",
+        "Check Device Manager (Windows) for any error flags"
+      ],
+      "safetyNote": "Use only data-capable USB cables, not charge-only cables.",
+      "severity": "medium"
+    }
+  ]
+}

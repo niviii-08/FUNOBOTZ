@@ -1,0 +1,216 @@
+{
+  "kitId": "HX401",
+  "robotName": "Hexi",
+  "emoji": "🤖",
+  "tagline": "Six legs, infinite possibilities — that's Hexi!",
+  "description": "Hexi is a hexapod (6-legged) robot for advanced learners aged 12+. Hexi introduces biomechanics, advanced programming, computer vision, and autonomous navigation.",
+  "color": "#2196F3",
+  "ageRange": "12+ years",
+  "difficulty": "Advanced",
+  "features": [
+    "6-legged hexapod locomotion",
+    "12 servo motors (2 per leg)",
+    "Camera module for computer vision",
+    "LIDAR distance sensor",
+    "IMU (gyroscope + accelerometer + magnetometer)",
+    "Raspberry Pi compatible",
+    "Python and C++ programming",
+    "Autonomous navigation mode",
+    "Object recognition capability",
+    "Rechargeable LiPo battery"
+  ],
+  "components": [
+    { "name": "Advanced Control Board", "qty": 1, "description": "Hexi's main processor" },
+    { "name": "Servo Motors (MG996R)", "qty": 12, "description": "2 per leg for full movement" },
+    { "name": "Camera Module", "qty": 1, "description": "For computer vision tasks" },
+    { "name": "LIDAR Sensor", "qty": 1, "description": "360-degree distance mapping" },
+    { "name": "IMU Module", "qty": 1, "description": "9-axis motion sensing" },
+    { "name": "Servo Driver Board", "qty": 1, "description": "Controls all 12 servos" },
+    { "name": "LiPo Battery (7.4V 3000mAh)", "qty": 1, "description": "High-capacity power" },
+    { "name": "LiPo Charger", "qty": 1, "description": "Balance charger for LiPo" },
+    { "name": "Hexapod Chassis Kit", "qty": 1, "description": "Aluminum frame and leg parts" },
+    { "name": "Wi-Fi Module", "qty": 1, "description": "Wireless connectivity" }
+  ],
+  "setupInstructions": [
+    "Read the full assembly manual before starting.",
+    "Assemble the central body frame using the aluminum parts.",
+    "Attach 6 leg assemblies to the body frame.",
+    "Install 2 servo motors per leg (12 total).",
+    "Mount the servo driver board and connect all 12 servos.",
+    "Install the main control board.",
+    "Mount the camera module on the front.",
+    "Attach the LIDAR sensor on top.",
+    "Connect the IMU module.",
+    "Install the Wi-Fi module.",
+    "Connect the LiPo battery (check polarity carefully).",
+    "Run the servo calibration wizard before first movement.",
+    "Install Funobotz Advanced IDE on your computer.",
+    "Connect via Wi-Fi and run the startup test sequence."
+  ],
+  "safetyInstructions": [
+    "LiPo batteries can be dangerous if punctured or overcharged — handle with care.",
+    "Never leave LiPo battery charging unattended.",
+    "Keep fingers away from moving legs during operation.",
+    "Do not operate on unstable surfaces.",
+    "Always run servo calibration before first use.",
+    "Do not modify the LiPo battery or charger.",
+    "Adult supervision required for users under 14."
+  ],
+  "learningStages": {
+    "beginner": {
+      "label": "Stage 1: Hexi Walks",
+      "topics": [
+        "Hexapod locomotion basics",
+        "Servo motor control",
+        "Basic gait programming",
+        "Remote control operation",
+        "Safety with advanced robots"
+      ],
+      "activities": [
+        "Make Hexi walk forward and backward",
+        "Program a turning sequence",
+        "Test all 6 legs individually"
+      ]
+    },
+    "intermediate": {
+      "label": "Stage 2: Hexi Sees",
+      "topics": [
+        "Computer vision basics",
+        "Camera module programming",
+        "Object detection",
+        "LIDAR mapping",
+        "Autonomous obstacle avoidance"
+      ],
+      "activities": [
+        "Program Hexi to detect and avoid obstacles",
+        "Create a simple LIDAR map of a room",
+        "Make Hexi follow a colored object"
+      ]
+    },
+    "advanced": {
+      "label": "Stage 3: Hexi Thinks",
+      "topics": [
+        "Autonomous navigation algorithms",
+        "Machine learning on edge devices",
+        "Custom gait design",
+        "Multi-sensor fusion",
+        "Building Hexi applications"
+      ],
+      "activities": [
+        "Program a fully autonomous room exploration",
+        "Train a custom object recognition model",
+        "Design and implement a new walking gait"
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "id": "faq_001",
+      "keywords": ["lipo", "battery", "charge", "charging", "power"],
+      "question": "How do I charge Hexi's LiPo battery?",
+      "answer": "Use ONLY the provided LiPo balance charger. Connect the main connector and the balance lead to the charger. Set to 7.4V LiPo, 1A charge rate. Never leave charging unattended. The charger will beep when done. A full charge takes about 3 hours."
+    },
+    {
+      "id": "faq_002",
+      "keywords": ["servo", "calibration", "leg", "position", "calibrate"],
+      "question": "How do I calibrate Hexi's servos?",
+      "answer": "Connect Hexi to the Funobotz Advanced IDE via Wi-Fi. Go to Tools > Servo Calibration. The wizard will guide you through setting the neutral position for each of the 12 servos. This is essential before first use and after any servo replacement."
+    },
+    {
+      "id": "faq_003",
+      "keywords": ["camera", "vision", "object detection", "computer vision", "see"],
+      "question": "How does Hexi's camera work?",
+      "answer": "Hexi's camera streams video to the IDE. In the Vision tab, you can see the live feed. Use the built-in OpenCV library to program object detection. Start with the color detection example in the tutorials — it's the easiest way to get started with computer vision!"
+    },
+    {
+      "id": "faq_004",
+      "keywords": ["lidar", "mapping", "distance", "scan", "map"],
+      "question": "How does the LIDAR sensor work?",
+      "answer": "The LIDAR spins and measures distances in all directions, creating a 2D map. In the IDE, go to Sensors > LIDAR to see the live map. You can use this data to program Hexi to navigate around obstacles automatically. Check the LIDAR tutorial for a full walkthrough."
+    },
+    {
+      "id": "faq_005",
+      "keywords": ["gait", "walk", "movement", "legs", "how to walk"],
+      "question": "How do I program Hexi's walking gait?",
+      "answer": "Hexi uses a tripod gait by default (3 legs move at a time). In the IDE, go to Motion > Gait Editor. You can adjust step height, speed, and leg sequence. Start with the preset gaits before creating custom ones. The tutorial 'My First Gait' is a great starting point!"
+    },
+    {
+      "id": "faq_006",
+      "keywords": ["python", "c++", "programming", "code", "language"],
+      "question": "What programming languages can I use with Hexi?",
+      "answer": "Hexi supports Python 3 and C++. Python is recommended for beginners — it's easier to read and has great libraries for robotics. C++ is available for performance-critical code. The IDE supports both with syntax highlighting and auto-complete."
+    },
+    {
+      "id": "faq_007",
+      "keywords": ["autonomous", "self", "navigate", "automatic", "ai"],
+      "question": "How do I make Hexi move autonomously?",
+      "answer": "Start with the Autonomous Navigation tutorial in the IDE. You'll combine LIDAR data with movement commands to make Hexi explore on its own. The basic algorithm: scan for obstacles, plan a path, move, repeat. It's your first step into real robotics AI!"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "id": "ts_001",
+      "category": "power",
+      "keywords": ["lipo", "battery", "swollen", "puffed", "damaged"],
+      "problem": "LiPo battery appears swollen or damaged",
+      "cause": "Overcharging, deep discharge, or physical damage",
+      "steps": [
+        "STOP — do not use a swollen LiPo battery",
+        "Place the battery in a fireproof container",
+        "Do not puncture, bend, or compress the battery",
+        "Contact Funobotz support for a replacement",
+        "Dispose of damaged LiPo batteries at a proper recycling facility"
+      ],
+      "safetyNote": "CRITICAL: A swollen LiPo battery is a fire hazard. Do not use it under any circumstances.",
+      "severity": "critical"
+    },
+    {
+      "id": "ts_002",
+      "category": "servo",
+      "keywords": ["servo", "jitter", "shaking", "not moving", "grinding"],
+      "problem": "Servo motors jittering or making grinding noise",
+      "cause": "Power supply issue, mechanical obstruction, or servo damage",
+      "steps": [
+        "Check LiPo battery voltage — should be above 7.0V",
+        "Check for any physical obstruction in the leg joints",
+        "Run servo test individually to identify the faulty servo",
+        "Check servo connector is fully seated in the driver board",
+        "If grinding noise, the servo gears may be stripped — contact support"
+      ],
+      "safetyNote": "Keep fingers away from moving legs during testing.",
+      "severity": "high"
+    },
+    {
+      "id": "ts_003",
+      "category": "vision",
+      "keywords": ["camera", "no image", "black screen", "vision not working"],
+      "problem": "Camera not showing image",
+      "cause": "Camera not enabled or connection issue",
+      "steps": [
+        "Check camera ribbon cable connection",
+        "In IDE, go to Settings > Enable Camera",
+        "Restart Hexi and reconnect",
+        "Check camera permissions in the IDE",
+        "Try the camera test: Tools > Hardware Test > Camera"
+      ],
+      "safetyNote": "Handle the camera ribbon cable gently — it tears easily.",
+      "severity": "medium"
+    },
+    {
+      "id": "ts_004",
+      "category": "navigation",
+      "keywords": ["lidar", "not scanning", "map blank", "lidar error"],
+      "problem": "LIDAR not scanning or showing blank map",
+      "cause": "LIDAR not spinning or connection issue",
+      "steps": [
+        "Check that the LIDAR is spinning (you should see it rotate)",
+        "Check LIDAR USB/serial connection to the board",
+        "In IDE, go to Sensors > LIDAR > Reconnect",
+        "Make sure you're in an open area — very close walls can confuse the LIDAR",
+        "Run LIDAR diagnostic: Tools > Diagnostics > LIDAR"
+      ],
+      "safetyNote": "Do not look directly into the LIDAR laser.",
+      "severity": "medium"
+    }
+  ]
+}

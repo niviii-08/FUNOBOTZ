@@ -1,0 +1,202 @@
+{
+  "kitId": "HT301",
+  "robotName": "Hoot",
+  "emoji": "🦉",
+  "tagline": "Wise Hoot knows all the answers!",
+  "description": "Hoot is an owl-shaped robot for learners aged 10-14. Hoot features advanced sensors, voice interaction, and introduces kids to AI concepts, data collection, and intermediate programming.",
+  "color": "#9C27B0",
+  "ageRange": "10-14 years",
+  "difficulty": "Intermediate",
+  "features": [
+    "360-degree rotating head",
+    "Microphone for voice commands",
+    "Speaker for voice responses",
+    "Infrared night vision sensor",
+    "Gyroscope and accelerometer",
+    "Wi-Fi connectivity",
+    "Python and Scratch programming",
+    "Data logging to SD card",
+    "Servo-controlled wings"
+  ],
+  "components": [
+    { "name": "Main Control Board (Advanced)", "qty": 1, "description": "Hoot's powerful brain with Wi-Fi" },
+    { "name": "Servo Motors", "qty": 3, "description": "Head rotation and wing movement" },
+    { "name": "DC Drive Motors", "qty": 2, "description": "Base movement" },
+    { "name": "Microphone Module", "qty": 1, "description": "Captures voice commands" },
+    { "name": "Speaker Module", "qty": 1, "description": "Hoot's voice output" },
+    { "name": "IR Night Sensor", "qty": 2, "description": "Detects in low light" },
+    { "name": "Gyroscope/Accelerometer", "qty": 1, "description": "Motion and tilt detection" },
+    { "name": "SD Card Module", "qty": 1, "description": "Data storage" },
+    { "name": "SD Card (8GB)", "qty": 1, "description": "Included storage card" },
+    { "name": "Wi-Fi Antenna", "qty": 1, "description": "Wireless connectivity" },
+    { "name": "Rechargeable Battery", "qty": 1, "description": "Li-ion 2000mAh" },
+    { "name": "Owl Body Chassis", "qty": 1, "description": "Hoot's owl-shaped body" }
+  ],
+  "setupInstructions": [
+    "Carefully unbox all components.",
+    "Assemble the base chassis and attach drive motors.",
+    "Mount the control board in the body cavity.",
+    "Attach servo motors for head (S1) and wings (S2, S3).",
+    "Connect drive motors to M1 and M2.",
+    "Install the microphone module in the head.",
+    "Connect the speaker to the AUDIO port.",
+    "Attach IR sensors to the eye positions.",
+    "Insert the gyroscope module into the IMU port.",
+    "Insert the SD card into the SD slot.",
+    "Connect the Wi-Fi antenna.",
+    "Insert the battery and connect to power.",
+    "Assemble the owl body shell.",
+    "Connect to Wi-Fi using the Funobotz setup app.",
+    "Run the initial calibration wizard."
+  ],
+  "safetyInstructions": [
+    "Do not rotate Hoot's head manually — use servo controls only.",
+    "Keep away from water — Wi-Fi module is not waterproof.",
+    "Do not block the microphone or speaker.",
+    "Handle the SD card carefully — do not bend or force it.",
+    "Charge only with the provided charger.",
+    "Do not expose to extreme temperatures."
+  ],
+  "learningStages": {
+    "beginner": {
+      "label": "Stage 1: Wake Up Hoot",
+      "topics": [
+        "Introduction to Hoot",
+        "Voice command basics",
+        "Head and wing movement",
+        "Wi-Fi setup",
+        "Basic sensor reading"
+      ],
+      "activities": [
+        "Give Hoot a voice command",
+        "Make Hoot rotate its head",
+        "Read gyroscope data in the app"
+      ]
+    },
+    "intermediate": {
+      "label": "Stage 2: Smart Hoot",
+      "topics": [
+        "Python programming with Hoot",
+        "Voice recognition programming",
+        "Data logging to SD card",
+        "Night vision sensor programming",
+        "Creating voice responses"
+      ],
+      "activities": [
+        "Program Hoot to respond to your name",
+        "Log temperature data over 1 hour",
+        "Create a night patrol mode"
+      ]
+    },
+    "advanced": {
+      "label": "Stage 3: AI Hoot",
+      "topics": [
+        "Introduction to machine learning concepts",
+        "Training Hoot to recognize sounds",
+        "Data analysis from SD card logs",
+        "Building a Hoot skill",
+        "Wi-Fi API integration"
+      ],
+      "activities": [
+        "Train Hoot to recognize 3 different sounds",
+        "Analyze a week of sensor data",
+        "Build a Hoot weather station"
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "id": "faq_001",
+      "keywords": ["wifi", "wi-fi", "connect", "internet", "network", "not connecting"],
+      "question": "How do I connect Hoot to Wi-Fi?",
+      "answer": "Turn Hoot on and open the Funobotz app. Go to Settings > Wi-Fi Setup. Enter your Wi-Fi network name and password. Hoot will connect and the Wi-Fi indicator will turn solid green. Hoot remembers your Wi-Fi for next time!"
+    },
+    {
+      "id": "faq_002",
+      "keywords": ["voice", "command", "microphone", "not listening", "voice command"],
+      "question": "Hoot is not responding to voice commands.",
+      "answer": "Make sure you're in a quiet environment. Speak clearly and say 'Hey Hoot' first, then your command. Check that the microphone is not blocked. In the app, go to Voice Settings and check the sensitivity level. Try increasing the microphone sensitivity."
+    },
+    {
+      "id": "faq_003",
+      "keywords": ["head", "rotate", "turning", "servo", "neck", "not rotating"],
+      "question": "Hoot's head is not rotating.",
+      "answer": "Check that the head servo wire is connected to S1 port. Make sure you're using the servo control in the app, not trying to rotate it manually. Run the servo test in Settings > Hardware Test > Servo Test."
+    },
+    {
+      "id": "faq_004",
+      "keywords": ["sd card", "data", "logging", "storage", "not saving"],
+      "question": "Hoot is not saving data to the SD card.",
+      "answer": "Make sure the SD card is fully inserted (you'll hear a click). The SD card must be formatted as FAT32. In the app, go to Data > Enable Logging. Check that there's enough space on the card (need at least 100MB free)."
+    },
+    {
+      "id": "faq_005",
+      "keywords": ["python", "scratch", "programming", "code", "how to"],
+      "question": "How do I program Hoot with Python?",
+      "answer": "Connect Hoot to your Wi-Fi network. Open the Funobotz Code Editor on your computer and select 'Connect to Hoot'. Choose Python mode. You can write code directly and click 'Upload to Hoot' to run it. Check the tutorials section for starter projects!"
+    },
+    {
+      "id": "faq_006",
+      "keywords": ["gyroscope", "tilt", "balance", "accelerometer", "motion"],
+      "question": "How does Hoot's gyroscope work?",
+      "answer": "Hoot's gyroscope detects tilting and rotation. In the app, go to Sensors > Motion to see live data. You can program Hoot to react when tilted — like flapping wings when picked up! The accelerometer also detects shaking and movement speed."
+    },
+    {
+      "id": "faq_007",
+      "keywords": ["night vision", "ir sensor", "dark", "infrared", "night"],
+      "question": "How does Hoot's night vision work?",
+      "answer": "Hoot's IR sensors detect objects in the dark using infrared light. In the app, enable Night Mode. Hoot can detect objects up to 30cm away in complete darkness. You can program Hoot to hoot when it detects something at night!"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "id": "ts_001",
+      "category": "connectivity",
+      "keywords": ["wifi", "not connecting", "network", "internet"],
+      "problem": "Hoot won't connect to Wi-Fi",
+      "cause": "Wrong password, 5GHz network, or signal too weak",
+      "steps": [
+        "Make sure you're using a 2.4GHz Wi-Fi network (Hoot doesn't support 5GHz)",
+        "Double-check the Wi-Fi password — it's case-sensitive",
+        "Move Hoot closer to the router",
+        "Restart your router",
+        "In the app, go to Settings > Wi-Fi > Forget Network, then reconnect",
+        "Check if other devices can connect to the same network"
+      ],
+      "safetyNote": "Do not share your Wi-Fi password with others.",
+      "severity": "low"
+    },
+    {
+      "id": "ts_002",
+      "category": "audio",
+      "keywords": ["speaker", "no sound", "voice", "audio", "silent"],
+      "problem": "Hoot has no sound output",
+      "cause": "Speaker disconnected or volume set to zero",
+      "steps": [
+        "Check speaker wire connection to AUDIO port",
+        "Check volume level in app Settings > Audio",
+        "Run speaker test: Settings > Hardware Test > Speaker",
+        "Make sure the speaker is not physically blocked",
+        "Try a factory reset of audio settings"
+      ],
+      "safetyNote": "Do not set volume to maximum for extended periods.",
+      "severity": "low"
+    },
+    {
+      "id": "ts_003",
+      "category": "servo",
+      "keywords": ["servo", "head", "wing", "not moving", "jittering", "shaking"],
+      "problem": "Servo motors jittering or not moving",
+      "cause": "Power issue or servo calibration needed",
+      "steps": [
+        "Make sure battery is fully charged",
+        "Run servo calibration: Settings > Calibrate > Servos",
+        "Check servo wire connections (S1, S2, S3)",
+        "Reduce servo speed in the app",
+        "Make sure nothing is physically blocking the servo movement"
+      ],
+      "safetyNote": "Never force servo movement manually — it can strip the gears.",
+      "severity": "medium"
+    }
+  ]
+}

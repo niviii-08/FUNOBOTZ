@@ -1,0 +1,264 @@
+{
+  "kitId": "QK101",
+  "robotName": "Quacky",
+  "emoji": "🦆",
+  "tagline": "Your friendly duck robot explorer!",
+  "description": "Quacky is a cheerful duck-shaped robot designed for young learners aged 6-10. It waddles, quacks, and helps kids learn basic robotics and coding concepts through fun activities.",
+  "color": "#FFD700",
+  "ageRange": "6-10 years",
+  "difficulty": "Beginner",
+  "features": [
+    "Waddle movement with dual motors",
+    "Sound module with quack sounds",
+    "LED eyes that change color",
+    "Line-following sensor",
+    "Obstacle avoidance sensor",
+    "Bluetooth remote control",
+    "Simple block-based coding support"
+  ],
+  "components": [
+    { "name": "Main Control Board", "qty": 1, "description": "The brain of Quacky" },
+    { "name": "DC Motors", "qty": 2, "description": "Powers the waddling movement" },
+    { "name": "Ultrasonic Sensor", "qty": 1, "description": "Detects obstacles ahead" },
+    { "name": "IR Line Sensor", "qty": 2, "description": "Follows black lines on white surface" },
+    { "name": "LED Module", "qty": 2, "description": "Quacky's glowing eyes" },
+    { "name": "Sound Buzzer", "qty": 1, "description": "Makes quack sounds" },
+    { "name": "Bluetooth Module", "qty": 1, "description": "Wireless control" },
+    { "name": "Battery Pack", "qty": 1, "description": "4x AA batteries" },
+    { "name": "Chassis (Duck Body)", "qty": 1, "description": "Quacky's cute duck body" }
+  ],
+  "setupInstructions": [
+    "Open the box and lay all parts on a flat surface.",
+    "Attach the two motors to the bottom of the duck chassis.",
+    "Connect the wheels to each motor shaft.",
+    "Insert the control board into the body slot.",
+    "Connect the motor wires to M1 and M2 ports on the board.",
+    "Attach the ultrasonic sensor to the front (Quacky's beak area).",
+    "Stick the IR sensors underneath the chassis.",
+    "Connect the LED eyes to the LED ports.",
+    "Insert 4 AA batteries into the battery pack.",
+    "Connect the battery pack to the power port.",
+    "Turn on the power switch — Quacky's eyes should light up!",
+    "Download the Funobotz app and pair via Bluetooth."
+  ],
+  "safetyInstructions": [
+    "Always turn off Quacky before changing batteries.",
+    "Do not let Quacky fall from tables — it can damage the sensors.",
+    "Keep Quacky away from water.",
+    "Do not force wires into wrong ports.",
+    "Adult supervision recommended for children under 6.",
+    "Do not cover the ultrasonic sensor while Quacky is moving."
+  ],
+  "learningStages": {
+    "beginner": {
+      "label": "Stage 1: Meet Quacky",
+      "topics": [
+        "What is a robot?",
+        "Parts of Quacky",
+        "Turning Quacky on and off",
+        "Using the remote control app",
+        "Making Quacky move forward and backward"
+      ],
+      "activities": [
+        "Drive Quacky around the room",
+        "Make Quacky quack 3 times",
+        "Change Quacky's eye color"
+      ]
+    },
+    "intermediate": {
+      "label": "Stage 2: Program Quacky",
+      "topics": [
+        "Introduction to block coding",
+        "Making Quacky follow a path",
+        "Using sensors",
+        "Loops and sequences",
+        "Obstacle avoidance"
+      ],
+      "activities": [
+        "Create a maze and guide Quacky through it",
+        "Program Quacky to follow a black line",
+        "Make Quacky stop when it sees an obstacle"
+      ]
+    },
+    "advanced": {
+      "label": "Stage 3: Build with Quacky",
+      "topics": [
+        "Introduction to text-based coding",
+        "Sensor data reading",
+        "Custom movement patterns",
+        "Creating your own Quacky challenges",
+        "Sharing your Quacky programs"
+      ],
+      "activities": [
+        "Write code to make Quacky dance",
+        "Build a Quacky obstacle course",
+        "Create a Quacky art project using movement"
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "id": "faq_001",
+      "keywords": ["turn on", "power", "start", "switch", "not turning on", "won't turn on"],
+      "question": "How do I turn Quacky on?",
+      "answer": "Flip the power switch on Quacky's belly to the ON position. Quacky's eyes should light up and you'll hear a quack sound! If nothing happens, check that the batteries are inserted correctly."
+    },
+    {
+      "id": "faq_002",
+      "keywords": ["battery", "batteries", "power", "dead", "replace", "low"],
+      "question": "How do I change Quacky's batteries?",
+      "answer": "Turn Quacky OFF first. Open the battery compartment on the bottom. Remove the old 4 AA batteries and insert 4 fresh AA batteries. Make sure the + and - ends match the markings inside. Close the compartment and turn Quacky back on!"
+    },
+    {
+      "id": "faq_003",
+      "keywords": ["bluetooth", "connect", "pair", "app", "phone", "tablet", "not connecting"],
+      "question": "How do I connect Quacky to my phone?",
+      "answer": "Open the Funobotz app on your phone or tablet. Turn on Bluetooth on your device. Turn Quacky on — the Bluetooth light will blink blue. In the app, tap 'Connect' and select 'Quacky-QK101' from the list. The light will turn solid blue when connected!"
+    },
+    {
+      "id": "faq_004",
+      "keywords": ["move", "moving", "wheel", "motor", "not moving", "stuck", "won't move"],
+      "question": "Quacky is not moving. What should I do?",
+      "answer": "First check if Quacky is turned on. Then check if the batteries are fresh. Make sure the motor wires are firmly connected to M1 and M2 ports. If using the app, check that Bluetooth is connected. Try pressing the forward button gently."
+    },
+    {
+      "id": "faq_005",
+      "keywords": ["line", "follow", "line following", "sensor", "black line", "not following"],
+      "question": "Quacky is not following the line. What's wrong?",
+      "answer": "Make sure you're using a thick black line on white paper. The IR sensors on the bottom need to be close to the surface — about 5-10mm. Clean the sensors with a soft cloth. Make sure the line-following mode is selected in the app."
+    },
+    {
+      "id": "faq_006",
+      "keywords": ["obstacle", "bump", "crash", "sensor", "not stopping", "ultrasonic"],
+      "question": "Quacky keeps bumping into things. How do I fix this?",
+      "answer": "Check that the ultrasonic sensor (on Quacky's beak) is not covered or blocked. Make sure obstacle avoidance mode is turned on in the app. Clean the sensor gently. The sensor works best in good lighting conditions."
+    },
+    {
+      "id": "faq_007",
+      "keywords": ["sound", "quack", "noise", "buzzer", "silent", "no sound"],
+      "question": "Quacky is not making any sounds.",
+      "answer": "Check if the sound is turned on in the app settings. Make sure the buzzer wire is connected to the BUZZ port on the control board. Try pressing the sound button in the app. If still silent, the buzzer may need to be reseated in its socket."
+    },
+    {
+      "id": "faq_008",
+      "keywords": ["eyes", "led", "light", "not lighting", "dark", "color"],
+      "question": "Quacky's eyes are not lighting up.",
+      "answer": "Check that the LED wires are connected to the LED1 and LED2 ports. Make sure Quacky is turned on. Try selecting a color in the app. If one eye works but not the other, check the connection for the non-working LED."
+    },
+    {
+      "id": "faq_009",
+      "keywords": ["coding", "program", "code", "block", "app", "how to code"],
+      "question": "How do I start coding with Quacky?",
+      "answer": "Open the Funobotz app and go to the 'Code' section. You'll see colorful blocks you can drag and drop! Start with the 'Move Forward' block. Connect blocks together to make Quacky do different things. Press the Play button to run your program!"
+    },
+    {
+      "id": "faq_010",
+      "keywords": ["reset", "restart", "frozen", "stuck", "not responding"],
+      "question": "Quacky is frozen and not responding.",
+      "answer": "Turn Quacky OFF using the power switch. Wait 10 seconds. Turn Quacky back ON. If the problem continues, remove the batteries for 30 seconds, then reinsert them. This resets Quacky's brain!"
+    }
+  ],
+  "troubleshooting": [
+    {
+      "id": "ts_001",
+      "category": "power",
+      "keywords": ["not turning on", "won't start", "dead", "no power", "power issue"],
+      "problem": "Quacky won't turn on",
+      "cause": "Dead batteries, loose battery connection, or power switch issue",
+      "steps": [
+        "Check if the power switch is in the ON position",
+        "Open the battery compartment and check battery orientation (+ and - must match)",
+        "Replace with 4 fresh AA batteries",
+        "Check that the battery connector is firmly plugged into the board",
+        "Look for any visible damage to the power switch"
+      ],
+      "safetyNote": "Always use the correct battery type (AA). Do not mix old and new batteries.",
+      "severity": "low"
+    },
+    {
+      "id": "ts_002",
+      "category": "motor",
+      "keywords": ["motor", "wheel", "not moving", "one side", "spinning wrong", "motor issue"],
+      "problem": "Motors not working or moving incorrectly",
+      "cause": "Loose motor wire connections or incorrect port assignment",
+      "steps": [
+        "Turn Quacky OFF",
+        "Check that the left motor wire is in the M1 port",
+        "Check that the right motor wire is in the M2 port",
+        "Make sure wires are pushed in firmly",
+        "Turn Quacky ON and test movement",
+        "If one motor works but not the other, swap the wires to test if the motor itself is faulty"
+      ],
+      "safetyNote": "Always turn off Quacky before touching wires.",
+      "severity": "medium"
+    },
+    {
+      "id": "ts_003",
+      "category": "bluetooth",
+      "keywords": ["bluetooth", "not connecting", "connection lost", "can't pair", "disconnecting"],
+      "problem": "Bluetooth connection issues",
+      "cause": "Distance too far, interference, or pairing not completed",
+      "steps": [
+        "Make sure Quacky is within 5 meters of your device",
+        "Turn Bluetooth OFF on your phone, then back ON",
+        "Close and reopen the Funobotz app",
+        "Turn Quacky OFF and back ON",
+        "In your phone's Bluetooth settings, forget 'Quacky-QK101' and re-pair",
+        "Make sure no other device is connected to Quacky"
+      ],
+      "safetyNote": "Only one device can connect to Quacky at a time.",
+      "severity": "low"
+    },
+    {
+      "id": "ts_004",
+      "category": "sensor",
+      "keywords": ["sensor", "line sensor", "ir sensor", "not detecting", "line following broken"],
+      "problem": "Line following sensor not working",
+      "cause": "Dirty sensors, wrong surface, or sensor height issue",
+      "steps": [
+        "Clean the IR sensors on the bottom with a dry soft cloth",
+        "Use a thick black line (at least 2cm wide) on white paper",
+        "Check sensor height — should be 5-10mm from surface",
+        "Make sure sensor wires are connected to IR1 and IR2 ports",
+        "Test in good lighting — avoid very bright sunlight",
+        "Recalibrate sensors in the app settings"
+      ],
+      "safetyNote": "Do not use wet cloth to clean sensors.",
+      "severity": "medium"
+    },
+    {
+      "id": "ts_005",
+      "category": "sensor",
+      "keywords": ["ultrasonic", "obstacle", "bumping", "not stopping", "crash"],
+      "problem": "Obstacle avoidance not working",
+      "cause": "Blocked sensor, wrong mode, or sensor damage",
+      "steps": [
+        "Check that nothing is blocking the ultrasonic sensor on the front",
+        "Clean the sensor gently",
+        "Make sure obstacle avoidance mode is enabled in the app",
+        "Test with a large flat object (like a book) in front of Quacky",
+        "Check sensor wire connection to the TRIG and ECHO ports",
+        "Reduce Quacky's speed — sensor works better at slower speeds"
+      ],
+      "safetyNote": "The sensor detects objects 2cm to 400cm away.",
+      "severity": "medium"
+    },
+    {
+      "id": "ts_006",
+      "category": "assembly",
+      "keywords": ["assembly", "fell apart", "loose", "broken", "piece", "not fitting"],
+      "problem": "Parts are loose or fell off",
+      "cause": "Incomplete assembly or rough handling",
+      "steps": [
+        "Turn Quacky OFF immediately",
+        "Refer to the assembly guide in the Funobotz app",
+        "Reattach any loose parts firmly",
+        "Check all screw connections are tight",
+        "Make sure all wire connectors are fully inserted",
+        "Contact Funobotz support if a part appears broken"
+      ],
+      "safetyNote": "Do not operate Quacky with loose parts — it could cause damage.",
+      "severity": "high"
+    }
+  ]
+}
